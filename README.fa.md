@@ -21,7 +21,7 @@
 <div dir="ltr">
 
 ```bash
-git clone https://github.com/USERNAME/expense-manager.git
+git clone https://github.com/hasanzadefaez-glitch/expense-manager.git
 cd expense-manager
 pip install -r requirements.txt
 python expense_app.py
