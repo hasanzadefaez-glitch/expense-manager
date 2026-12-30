@@ -17,7 +17,7 @@ A desktop app for tracking monthly income and expenses, with a fully Persian int
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/USERNAME/expense-manager.git
+git clone https://github.com/hasanzadefaez/expense-manager.git
 cd expense-manager
 pip install -r requirements.txt
 python expense_app.py
